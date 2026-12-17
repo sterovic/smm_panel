@@ -1,9 +1,15 @@
 # SmmPanel
 
-A Ruby client for SMM panel reseller APIs. It ships with
-[YTbot](https://www.ytbot.com/api_manual_v2) and
-[JustAnotherPanel](https://justanotherpanel.com/api), and works with any other
-panel that speaks the same "v2" API after a three-line subclass.
+A Ruby client for SMM panel reseller APIs: [YTbot](https://www.ytbot.com/api_manual_v2),
+[JustAnotherPanel](https://justanotherpanel.com/api), and any panel using the
+same standard API. Check your balance, list services, place orders, and check,
+refill and cancel them.
+
+Most SMM panels expose the same API: a `POST` to one endpoint (usually ending in
+`/api/v2`) with your API key and an action such as `services`, `add` or
+`status`, answered in the same JSON format. YTbot and JustAnotherPanel are built
+in; any other panel using that API can be added with a three-line subclass (see
+[Adding another panel](#adding-another-panel)).
 
 - One interface for every panel; pick the panel in an initializer or per client.
 - Typed, immutable results: money as `BigDecimal`, IDs as `Integer`, statuses as symbols.

@@ -25,8 +25,8 @@ require_relative "smm_panel/panels"
 require_relative "smm_panel/configuration"
 require_relative "smm_panel/client"
 
-# A Ruby client for SMM panel APIs (YTbot, JustAnotherPanel, and any panel
-# speaking the same "v2" API).
+# A Ruby client for SMM panel reseller APIs: YTbot, JustAnotherPanel, and any
+# panel using the same standard API.
 #
 # @example
 #   SmmPanel.configure do |config|
