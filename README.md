@@ -1,5 +1,8 @@
 # SmmPanel
 
+[![Gem Version](https://badge.fury.io/rb/smm_panel.svg?icon=si%3Arubygems)](https://badge.fury.io/rb/smm_panel)
+[![CI](https://github.com/sterovic/smm_panel/actions/workflows/main.yml/badge.svg)](https://github.com/sterovic/smm_panel/actions/workflows/main.yml)
+
 A Ruby client for SMM panel reseller APIs: [YTbot](https://www.ytbot.com/api_manual_v2),
 [JustAnotherPanel](https://justanotherpanel.com/api), and any panel using the
 same standard API. Check your balance, list services, place orders, and check,
