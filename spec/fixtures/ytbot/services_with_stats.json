@@ -1,0 +1,45 @@
+[
+  {
+    "service": "1",
+    "name": "Followers",
+    "type": "Default",
+    "category": "Instagram Followers",
+    "description": "Real-looking followers, 30 days refill",
+    "dripfeed": true,
+    "refill": true,
+    "cancel": false,
+    "rate": "0.90",
+    "min": "50",
+    "max": "10000",
+    "statistics": {
+      "available": true,
+      "performance": 87,
+      "advanced_drop_tracking": false,
+      "uptime": 99.5,
+      "day": {
+        "completed_orders": "Less Than 5",
+        "estimated_start": null,
+        "speed_ranges": null,
+        "eta_percent": null,
+        "drop_rate": null
+      },
+      "week": {
+        "completed_orders": 42,
+        "estimated_start": 1800,
+        "speed_ranges": [
+          { "quantity_min": 50, "quantity_max": 1000, "speed_per_day": 5000 },
+          { "quantity_min": 1001, "quantity_max": 10000, "speed_per_day": 20000 }
+        ],
+        "eta_percent": 93.2,
+        "drop_rate": 0
+      },
+      "month": {
+        "completed_orders": "More Than 100",
+        "estimated_start": 2400,
+        "speed_ranges": [],
+        "eta_percent": 91,
+        "drop_rate": 1.5
+      }
+    }
+  }
+]

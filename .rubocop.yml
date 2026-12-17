@@ -1,0 +1,61 @@
+plugins:
+  - rubocop-rake
+  - rubocop-rspec
+
+AllCops:
+  TargetRubyVersion: 3.3
+  NewCops: enable
+  SuggestExtensions: false
+
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
+
+Style/StringLiteralsInInterpolation:
+  EnforcedStyle: double_quotes
+
+Layout/LineLength:
+  Max: 120
+
+# Error classes are documented together in errors.rb; value objects through
+# YARD attribute tags.
+Style/Documentation:
+  Exclude:
+    - "spec/**/*"
+
+Metrics/ClassLength:
+  Exclude:
+    - "lib/smm_panel/client.rb" # one documented delegating method per API action
+    - "lib/smm_panel/panels/base.rb" # one request/parse pair per API action
+
+Metrics/BlockLength:
+  Exclude:
+    - "spec/**/*"
+    - "*.gemspec"
+
+Metrics/MethodLength:
+  Max: 20
+
+Metrics/ParameterLists:
+  CountKeywordArgs: false
+
+RSpec/ExampleLength:
+  Max: 15
+
+RSpec/MultipleExpectations:
+  Max: 6
+
+RSpec/NestedGroups:
+  Max: 4
+
+# Named keyword splats (**options) document better in YARD than anonymous ones.
+Style/ArgumentsForwarding:
+  Enabled: false
+
+# The from_api mappers assign one attribute per line.
+Metrics/AbcSize:
+  Max: 25
+
+# YARD documents `class Foo < Data.define(...)` as a class with attributes,
+# but not `Foo = Data.define(...)`.
+Style/DataInheritance:
+  Enabled: false

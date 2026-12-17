@@ -1,0 +1,5 @@
+[
+  { "refill": 987, "status": "Completed" },
+  { "refill": 988, "status": { "error": "Refill not found" } },
+  { "refill": 989, "status": "Rejected" }
+]

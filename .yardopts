@@ -1,0 +1,9 @@
+--markup markdown
+--no-private
+--hide-api private
+--readme README.md
+--title "SmmPanel"
+lib/**/*.rb
+-
+CHANGELOG.md
+LICENSE.txt

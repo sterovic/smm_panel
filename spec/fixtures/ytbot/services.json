@@ -1,0 +1,28 @@
+[
+  {
+    "service": "1",
+    "name": "Followers",
+    "type": "Default",
+    "category": "Instagram Followers",
+    "description": "Real-looking followers, 30 days refill",
+    "dripfeed": true,
+    "refill": true,
+    "cancel": false,
+    "rate": "0.90",
+    "min": "50",
+    "max": "10000"
+  },
+  {
+    "service": "2",
+    "name": "Comments",
+    "type": "Custom Comments",
+    "category": "Instagram Comments",
+    "description": "",
+    "dripfeed": false,
+    "refill": false,
+    "cancel": true,
+    "rate": "8",
+    "min": "10",
+    "max": "1500"
+  }
+]

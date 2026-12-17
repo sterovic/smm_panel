@@ -1,0 +1,16 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "bundler/setup"
+require "smm_panel"
+
+# Configure from the environment to try real calls, e.g.:
+#   SMM_PANEL=ytbot SMM_PANEL_API_KEY=... bin/console
+#   >> SmmPanel.client.balance
+SmmPanel.configure do |config|
+  config.panel = ENV["SMM_PANEL"] if ENV["SMM_PANEL"]
+  config.api_key = ENV["SMM_PANEL_API_KEY"] if ENV["SMM_PANEL_API_KEY"]
+end
+
+require "irb"
+IRB.start(__FILE__)

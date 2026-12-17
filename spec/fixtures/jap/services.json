@@ -1,0 +1,24 @@
+[
+  {
+    "service": 1,
+    "name": "Followers",
+    "type": "Default",
+    "category": "Instagram Followers",
+    "rate": "0.90",
+    "min": "50",
+    "max": "10000",
+    "refill": true,
+    "cancel": false
+  },
+  {
+    "service": 2,
+    "name": "Comments",
+    "type": "Custom Comments",
+    "category": "Instagram Comments",
+    "rate": "8",
+    "min": "10",
+    "max": "1500",
+    "refill": false,
+    "cancel": true
+  }
+]
