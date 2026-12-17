@@ -34,7 +34,7 @@ in; any other panel using that API can be added with a three-line subclass (see
 Add it to your Gemfile:
 
 ```ruby
-gem "smm_panel", "~> 0.1"
+gem "smm_panel", "~> 0.1.0"
 ```
 
 and run `bundle install`. SmmPanel needs Ruby 3.3 or newer.
@@ -330,7 +330,8 @@ constructors) can change in any release.
 
 Before 1.0, a minor release (0.x.0) may contain breaking changes, which the
 [changelog](CHANGELOG.md) will spell out. Patch releases (0.1.x) never break.
-Pin with `"~> 0.1.0"` if you want only patch releases.
+That's why the install line pins `"~> 0.1.0"`: Bundler then updates to new
+patch releases only, and moving to 0.2 is a deliberate change to your Gemfile.
 
 Supported Ruby versions are the ones still maintained upstream (currently
 3.3, 3.4 and 4.0). Dropping one is announced in the changelog and only happens
